@@ -1,7 +1,7 @@
 class EnteCli < Formula
   desc "Ente's new CLI for terminals and agents"
   homepage "https://ente.com/help/cli/"
-  version "0.4.9"
+  version "0.4.10"
   license "AGPL-3.0-only"
 
   livecheck do
@@ -13,22 +13,22 @@ class EnteCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/ente/ente/releases/download/ente-cli-v#{version}/ente-cli-v#{version}-macos-arm64.tar.gz"
-      sha256 "0d063ae38b1504429944689dee3da04ce78f6ebcfdcf970c56e1e53049064acc"
+      sha256 "eb4d8f15c6970c49269e88fef178fde80b31f62c2dc53b4a07459f09cb4d92c9"
     end
     on_intel do
       url "https://github.com/ente/ente/releases/download/ente-cli-v#{version}/ente-cli-v#{version}-macos-amd64.tar.gz"
-      sha256 "d4398d61360abab3b1db99936d1128f646b65a9dfdc22b14f39911cc5a4e9878"
+      sha256 "b8a18a294f82f8c1d13a9052ad7bab3d9a6e82c597478581ea1d0e48945739c6"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/ente/ente/releases/download/ente-cli-v#{version}/ente-cli-v#{version}-linux-arm64.tar.gz"
-      sha256 "b158b18731a73807c0499cd10aee13c5fcf9ee61bf641e59009c77ce8b4fa1e2"
+      sha256 "280226c5cb39eba57ed8d5698b71d10ee14880aff5c21ce8a39a959e500089b5"
     end
     on_intel do
       url "https://github.com/ente/ente/releases/download/ente-cli-v#{version}/ente-cli-v#{version}-linux-amd64.tar.gz"
-      sha256 "58ac29bfaaca54225cd0c19385abe68bf63641b9bb2aef1d52ddff278339e02e"
+      sha256 "1accf5456a75bad899ea0229b14e80d47a8680e86762c6376eba6dfc484e1cc8"
     end
   end
 
